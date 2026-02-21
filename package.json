@@ -1,0 +1,16 @@
+
+
+
+
+{
+	  "name": "api-node-multistage",
+	   "version": "1.0.0",
+	   "description": "Estudo de Docker Multi-stage",
+	   "main": "server.js",
+	  "scripts": {
+	  "start": "node server.js"
+	 },
+	 "dependencies": {
+	 "express": "^4.18.2"
+	 }
+}
